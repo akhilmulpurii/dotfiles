@@ -45,6 +45,7 @@ cask "zed"
 # Productivity
 cask "raycast"
 cask "claude"
+cask "claude-code"
 cask "chatgpt"
 cask "copilot-cli"
 cask "zennotes/tap/zennotes"
