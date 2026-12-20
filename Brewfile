@@ -59,7 +59,7 @@ cask "iina"
 cask "vlc"
 
 # Utilities
-cask "twingate"
+cask "netbird-app"
 cask "etcher"
 cask "mos"
 cask "android-platform-tools"
