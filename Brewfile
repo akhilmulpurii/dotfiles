@@ -15,6 +15,7 @@ brew "mkvtoolnix"
 brew "nicotine-plus"
 
 # CLI Utilities
+brew "chezmoi"
 brew "lazygit"
 brew "media-info"
 brew "ripgrep"
@@ -36,7 +37,7 @@ brew "fish"
 cask "font-jetbrains-mono-nerd-font"
 
 # Browsers
-# cask "brave-browser"
+cask "helium-browser"
 
 # Terminals / Editors
 cask "ghostty"
@@ -59,7 +60,7 @@ cask "vlc"
 
 # Utilities
 cask "twingate"
-cask "balenaetcher"
+cask "etcher"
 cask "mos"
 cask "android-platform-tools"
 cask "android-commandlinetools"
