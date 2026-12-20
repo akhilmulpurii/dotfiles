@@ -58,7 +58,6 @@ cask "iina"
 cask "vlc"
 
 # Utilities
-cask "bitwarden"
 cask "twingate"
 cask "balenaetcher"
 cask "mos"
@@ -70,3 +69,4 @@ mas "WhatsApp", id: 310633997
 mas "Word",     id: 462054704
 mas "Excel",    id: 462058435
 mas "Outlook",  id: 985367838
+mas "Bitwarden", id: 1352778147
